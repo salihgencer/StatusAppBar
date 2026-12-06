@@ -1,0 +1,1 @@
+CPU, Speicher, Festplatte und Netzwerk live in der Menüleiste. Warnungen nennen die verantwortliche App. Komplett lokal: kein Konto, keine Werbung, keine Analyse.

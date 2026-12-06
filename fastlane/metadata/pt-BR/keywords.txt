@@ -1,0 +1,1 @@
+cpu,ram,memória,disco,rede,bateria,sistema,alertas,uso,temperatura,ventoinha,desempenho

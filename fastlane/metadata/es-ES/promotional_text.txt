@@ -1,0 +1,1 @@
+CPU, memoria, disco y red en vivo en la barra de menús. Alertas inteligentes que nombran la app responsable. Totalmente local: sin cuentas, sin anuncios, sin analíticas.

@@ -1,0 +1,4 @@
+v1.5.0 — Nouvelles langues :
+
+• StatusAppBar est désormais disponible en allemand, espagnol, français et portugais du Brésil (en plus du turc et de l'anglais)
+• Le chat de démonstration IA et l'analyse de diagnostic répondent désormais dans la langue de l'interface

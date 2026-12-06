@@ -9,11 +9,16 @@ options:
   # Kaynak dil Türkçe: koddaki literal'ler katalog anahtarıdır; İngilizce
   # çeviriler Resources/Localizable.xcstrings içinde yaşar.
   developmentLanguage: tr
-  # Katalogdaki `en` bölgesi üretilen projede kalsın. Aksi halde İngilizce
-  # Mac, Türkçe anahtarın yanına katalogsuz İngilizce literal koyar.
+  # Katalogdaki bölgeler üretilen projede kalsın. Aksi halde o dildeki Mac,
+  # Türkçe anahtarın yanına katalogsuz literal koyar (dil karışır).
+  # Info.plist CFBundleLocalizations ile aynı liste.
   knownRegions:
     - tr
     - en
+    - de
+    - es
+    - fr
+    - pt-BR
     - Base
 targets:
   StatusAppBar:

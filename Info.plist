@@ -9,9 +9,9 @@
     <key>CFBundleIdentifier</key>
     <string>com.salihgencer.statusappbar</string>
     <key>CFBundleVersion</key>
-    <string>9</string>
+    <string>10</string>
     <key>CFBundleShortVersionString</key>
-    <string>1.4.0</string>
+    <string>1.5.0</string>
     <!-- İkon: hem build.sh (Resources/AppIcon.icns kopyalar) hem Xcode
          (Resources kaynak olarak dahil) aynı dosyayı kullanır. -->
     <key>CFBundleIconFile</key>
@@ -21,14 +21,19 @@
     <false/>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
-    <!-- Kaynak dil Türkçe; İngilizce çeviriler Localizable.xcstrings'ten
-         gelen en.lproj ile sağlanır. -->
+    <!-- Kaynak dil Türkçe; diğer diller (en, de, es, fr, pt-BR)
+         Localizable.xcstrings'ten derlenen .lproj klasörleriyle sağlanır.
+         Liste project.yml knownRegions ile aynı kalmalı. -->
     <key>CFBundleDevelopmentRegion</key>
     <string>tr</string>
     <key>CFBundleLocalizations</key>
     <array>
         <string>tr</string>
         <string>en</string>
+        <string>de</string>
+        <string>es</string>
+        <string>fr</string>
+        <string>pt-BR</string>
     </array>
     <key>CFBundleExecutable</key>
     <string>StatusAppBar</string>

@@ -1,0 +1,28 @@
+StatusAppBar é um monitor do sistema leve e totalmente local que mantém o pulso do seu Mac na barra de menus. Sem Terminal, sem ícone no Dock, sem peso em segundo plano.
+
+INDICADOR AO VIVO
+Uso de CPU, memória, disco e rede: as métricas que você escolher, sempre à vista. O indicador fica vermelho quando o sistema está sob carga, para você perceber a pressão num relance. O modo de largura inteligente "Auto" resolve o aperto da barra de menus nos MacBooks com entalhe: um único ponto quando tudo está calmo, a métrica mais pressionada sob estresse.
+
+ALERTAS INTELIGENTES
+Receba avisos sobre as condições que realmente deixam um Mac quente, lento e sem bateria, com o nome do app responsável:
+• Pressão de memória (swap enchendo)
+• Devorador de CPU (um app saturando os núcleos)
+• Limitação térmica
+• Lembrete de tempo ligado prolongado
+• Consumo anormal de bateria
+Mecanismos de histerese, espera e intervalo entre avisos evitam falsos alarmes, e você recebe uma notificação de "voltou ao normal" quando a condição se resolve.
+
+ANÁLISE PROFUNDA (Gemini)
+Envie um instantâneo do sistema ao Gemini com um clique, receba um diagnóstico priorizado e faça perguntas de acompanhamento numa janela de chat. Usa a sua própria chave de API do Gemini; só é executada quando você clica no botão, sem requisições em segundo plano.
+
+PAINEL DETALHADO
+• CPU: total + por núcleo, carga média, divisão entre núcleos P/E
+• Memória: uso, swap, comprimida, tráfego de swap
+• Disco: uso por volume + taxa de leitura/gravação ao vivo
+• Energia: nível da bateria, saúde, contagem de ciclos, potência instantânea em watts
+• Rede: taxa de download/upload ao vivo
+
+PRIVACIDADE
+Nenhum dado é coletado; sem análises, sem contas, sem anúncios. A análise profunda é opcional e só envia um resumo do sistema ao Google Gemini quando você a inicia explicitamente.
+
+Observação: devido às regras de segurança da App Store (sandbox), a lista de processos mostra apenas os apps executados na sua própria conta de usuário.

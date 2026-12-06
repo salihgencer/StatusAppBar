@@ -149,7 +149,7 @@ platform :mac do
     upload_to_app_store(
       api_key: api_key,
       platform: "osx",
-      app_version: "1.4.0",
+      app_version: "1.5.0",
       skip_binary_upload: true,
       skip_screenshots: false,
       overwrite_screenshots: true,
@@ -170,7 +170,7 @@ platform :mac do
     upload_to_app_store(
       api_key: api_key,
       platform: "osx",
-      app_version: "1.4.0",
+      app_version: "1.5.0",
       skip_binary_upload: true,
       skip_metadata: true,
       skip_screenshots: true,
@@ -185,10 +185,10 @@ platform :mac do
         content_rights_has_rights: true
       },
       app_review_information: {
-        notes: "Build 9 addresses the 26 August 2026 Guideline 2.1(a) rejection: " \
-               "the menu bar panel is one language per locale. Turkish is the " \
-               "source language and English comes from the string catalog. The " \
-               "Turkish and English screenshots were regenerated to match. " \
+        notes: "Version 1.5.0 (build 10) adds German, Spanish, French and Brazilian " \
+               "Portuguese. The menu bar panel stays one language per locale: Turkish is the " \
+               "source language and the other five come from the string catalog; the AI demo " \
+               "chat answers in the interface language. " \
                "Menu bar system monitor; no account is required anywhere. The AI " \
                "deep-analysis feature includes a built-in DEMO provider that " \
                "demonstrates the full experience on-device without any API key or " \

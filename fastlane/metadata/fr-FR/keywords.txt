@@ -1,0 +1,1 @@
+cpu,ram,mémoire,disque,réseau,batterie,système,alertes,utilisation,température,ventilateur

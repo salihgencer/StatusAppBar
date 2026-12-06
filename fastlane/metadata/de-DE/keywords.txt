@@ -1,0 +1,1 @@
+cpu,ram,speicher,festplatte,netzwerk,batterie,akku,auslastung,temperatur,lüfter,warnung,leistung

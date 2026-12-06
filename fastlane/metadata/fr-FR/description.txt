@@ -1,0 +1,28 @@
+StatusAppBar est un moniteur système léger et entièrement local qui garde le pouls de votre Mac dans la barre des menus. Pas de Terminal, pas d'icône dans le Dock, pas de surcharge en arrière-plan.
+
+INDICATEUR EN DIRECT
+Utilisation du CPU, de la mémoire, du disque et du réseau : les mesures de votre choix, toujours visibles. L'indicateur passe au rouge quand le système est sous charge, pour repérer la pression d'un coup d'œil. Le mode de largeur intelligent « Auto » règle l'encombrement de la barre des menus sur les MacBook à encoche : un simple point quand tout est calme, la mesure la plus sollicitée en cas de stress.
+
+ALERTES INTELLIGENTES
+Soyez averti des situations qui rendent réellement un Mac chaud, lent et à court de batterie, avec le nom de l'app responsable :
+• Pression sur la mémoire (le swap se remplit)
+• Processus gourmand en CPU (une app sature les cœurs)
+• Bridage thermique
+• Rappel de longue durée d'activité
+• Décharge anormale de la batterie
+Des mécanismes d'hystérésis, de délai de maintien et de délai entre alertes écartent les fausses alertes, et une notification « revenu à la normale » vous prévient quand la situation est rétablie.
+
+ANALYSE APPROFONDIE (Gemini)
+Envoyez un instantané du système à Gemini en un clic, obtenez un diagnostic hiérarchisé et posez des questions de suivi dans une fenêtre de discussion. Utilise votre propre clé API Gemini ; ne s'exécute que lorsque vous cliquez sur le bouton, sans aucune requête en arrière-plan.
+
+PANNEAU DÉTAILLÉ
+• CPU : total + par cœur, charge moyenne, répartition des cœurs P/E
+• Mémoire : utilisation, swap, compressée, trafic de swap
+• Disque : occupation par volume + débit de lecture/écriture en direct
+• Alimentation : niveau de batterie, état, nombre de cycles, puissance instantanée en watts
+• Réseau : débit de réception/envoi en direct
+
+CONFIDENTIALITÉ
+Aucune donnée n'est collectée ; ni analyse, ni compte, ni publicité. L'analyse approfondie est facultative et n'envoie un résumé du système à Google Gemini que lorsque vous la lancez explicitement.
+
+Remarque : en raison des règles de sécurité de l'App Store (sandbox), la liste des processus n'affiche que les apps exécutées sous votre propre compte utilisateur.
