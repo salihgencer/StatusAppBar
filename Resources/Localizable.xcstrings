@@ -917,7 +917,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bei der Anmeldung starten"
+            "value": "Bei der Anmeldung öffnen"
           }
         },
         "en": {
@@ -935,13 +935,13 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrir à la connexion"
+            "value": "Ouvrir avec la session"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir ao iniciar sessão"
+            "value": "Abrir no início da sessão"
           }
         }
       }
@@ -3111,7 +3111,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Encerrar"
+            "value": "Finalizar"
           }
         }
       }
@@ -5561,7 +5561,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sair"
+            "value": "Encerrar"
           }
         }
       }
