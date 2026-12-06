@@ -1,0 +1,10 @@
+v1.4.0 — Mise à jour majeure :
+
+• Surveillance du GPU : utilisation du GPU en direct et nom du modèle
+• Journal des pics : enregistre les pics soudains de CPU et de mémoire et nomme l'app
+• Température et ventilateurs : température du CPU, du GPU et de la batterie, vitesse des ventilateurs
+• Historique du score de santé : tendance des performances sur la session
+• Analyse du disque : analysez un dossier et listez les fichiers les plus volumineux
+• Exportation : enregistrez les mesures actuelles au format CSV ou JSON
+• Rapport IA hebdomadaire : schémas des pics et tendances des performances
+• Langue : le panneau de la barre des menus s'affiche désormais dans une seule langue selon la région

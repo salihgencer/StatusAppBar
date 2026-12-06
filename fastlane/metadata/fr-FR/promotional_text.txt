@@ -1,0 +1,1 @@
+CPU, mémoire, disque et réseau en direct dans la barre des menus. Des alertes qui nomment l'app responsable. Entièrement local : ni compte, ni pub, ni analyse.

@@ -1,0 +1,10 @@
+v1.4.0 — Großes Update:
+
+• GPU-Überwachung: GPU-Auslastung live und Modellname
+• Lastspitzen-Protokoll: zeichnet plötzliche CPU- und Speicherspitzen auf und nennt die App
+• Temperatur und Lüfter: Temperatur von CPU, GPU und Batterie sowie Lüftergeschwindigkeit
+• Verlauf des Zustandswerts: Leistungstrend für die Sitzung
+• Festplattenanalyse: einen Ordner scannen und die größten Dateien auflisten
+• Export: aktuelle Messwerte als CSV oder JSON speichern
+• Wöchentlicher KI-Bericht: Muster bei Lastspitzen und Leistungstrends
+• Sprache: Das Menüleisten-Panel erscheint jetzt durchgehend in einer Sprache, passend zur eingestellten Region

@@ -1,0 +1,28 @@
+StatusAppBar ist ein schlanker, vollständig lokaler Systemmonitor, der den Puls deines Mac in der Menüleiste zeigt. Kein Terminal, kein Dock-Symbol, kein Ballast im Hintergrund.
+
+LIVE-ANZEIGE
+CPU-, Speicher-, Festplatten- und Netzwerkauslastung – die Werte, die du auswählst, immer sichtbar. Die Anzeige färbt sich rot, wenn das System unter Last gerät, damit du Engpässe auf einen Blick erkennst. Der intelligente Breitenmodus „Auto“ löst das Platzproblem in der Menüleiste von MacBooks mit Notch: ein einzelner Punkt, wenn alles ruhig ist, unter Last der am stärksten belastete Wert.
+
+INTELLIGENTE WARNUNGEN
+Erhalte Mitteilungen über die Zustände, die einen Mac wirklich heiß, langsam und batterieschwach machen – mit dem Namen der verantwortlichen App:
+• Speicherdruck (Swap läuft voll)
+• CPU-Fresser (eine App lastet die Kerne aus)
+• Thermische Drosselung
+• Erinnerung bei langer Laufzeit
+• Ungewöhnlicher Batterieverbrauch
+Hysterese, Wartezeit und Abklingzeit halten Fehlalarme fern, und du bekommst eine „wieder normal“-Mitteilung, sobald sich ein Zustand normalisiert hat.
+
+TIEFENANALYSE (Gemini)
+Sende mit einem Klick eine Momentaufnahme des Systems an Gemini, erhalte eine priorisierte Diagnose und stelle in einem Chatfenster Folgefragen. Nutzt deinen eigenen Gemini-API-Schlüssel; läuft nur, wenn du auf die Schaltfläche klickst – keine Anfragen im Hintergrund.
+
+DETAILLIERTES PANEL
+• CPU: gesamt + pro Kern, Durchschnittslast, Aufteilung in P- und E-Kerne
+• Speicher: Belegung, Swap, komprimiert, Swap-Verkehr
+• Festplatte: Belegung pro Volume + Lese-/Schreibdurchsatz live
+• Energie: Ladestand, Zustand, Ladezyklen, aktuelle Leistung in Watt
+• Netzwerk: Download-/Upload-Durchsatz live
+
+DATENSCHUTZ
+Es werden keine Daten erfasst; keine Analyse, keine Konten, keine Werbung. Die Tiefenanalyse ist optional und sendet nur dann eine Systemzusammenfassung an Google Gemini, wenn du sie ausdrücklich startest.
+
+Hinweis: Aufgrund der Sicherheitsregeln des App Store (Sandbox) zeigt die Prozessliste nur Apps an, die unter deinem eigenen Benutzeraccount laufen.

@@ -142,7 +142,7 @@ enum DiagnosticReport {
             - Say "not certain" when you are not. No false confidence.
             - You have tools: call get_system_status or list_processes whenever \
             you need current numbers; never reason from stale data.
-            - Write in English. Be brief and direct. Skip the intro, go straight to items.
+            - Write in \(AILocale.englishLanguageName). Be brief and direct. Skip the intro, go straight to items.
 
             ---
             \(build(s, alerts: alerts))

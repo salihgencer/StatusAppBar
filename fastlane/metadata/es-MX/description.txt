@@ -1,0 +1,28 @@
+StatusAppBar es un monitor del sistema ligero y totalmente local que mantiene el pulso de tu Mac en la barra de menús. Sin Terminal, sin icono en el Dock, sin procesos pesados en segundo plano.
+
+INDICADOR EN VIVO
+Uso de CPU, memoria, disco y red: las métricas que elijas, siempre a la vista. El indicador se vuelve rojo cuando el sistema está bajo carga, para que detectes la presión de un vistazo. El modo de ancho inteligente "Auto" resuelve la saturación de la barra de menús en los MacBook con muesca: un solo punto cuando todo está tranquilo y la métrica más exigida cuando hay estrés.
+
+ALERTAS INTELIGENTES
+Recibe avisos de las situaciones que realmente hacen que un Mac se caliente, vaya lento y se quede sin batería, con el nombre de la app responsable:
+• Presión de memoria (el swap se llena)
+• Acaparador de CPU (una app satura los núcleos)
+• Limitación térmica
+• Recordatorio de tiempo activo prolongado
+• Consumo anómalo de batería
+Los mecanismos de histéresis, espera y enfriamiento evitan las falsas alarmas, y recibes una notificación de "vuelta a la normalidad" cuando la situación se resuelve.
+
+ANÁLISIS PROFUNDO (Gemini)
+Envía una instantánea del sistema a Gemini con un clic, obtén un diagnóstico priorizado y haz preguntas de seguimiento en una ventana de chat. Usa tu propia clave de API de Gemini; solo se ejecuta cuando haces clic en el botón, sin solicitudes en segundo plano.
+
+PANEL DETALLADO
+• CPU: total + por núcleo, carga media, reparto de núcleos P/E
+• Memoria: uso, swap, comprimida, tráfico de swap
+• Disco: uso por volumen + velocidad de lectura/escritura en vivo
+• Energía: nivel de batería, estado, número de ciclos, consumo instantáneo en vatios
+• Red: velocidad de bajada/subida en vivo
+
+PRIVACIDAD
+No se recopila ningún dato; sin analíticas, sin cuentas, sin anuncios. El análisis profundo es opcional y solo envía un resumen del sistema a Google Gemini cuando tú lo inicias expresamente.
+
+Nota: por las normas de seguridad de la App Store (sandbox), la lista de procesos solo muestra las apps que se ejecutan con tu propia cuenta de usuario.

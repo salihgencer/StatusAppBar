@@ -21,14 +21,19 @@
     <false/>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
-    <!-- Kaynak dil Türkçe; İngilizce çeviriler Localizable.xcstrings'ten
-         gelen en.lproj ile sağlanır. -->
+    <!-- Kaynak dil Türkçe; diğer diller (en, de, es, fr, pt-BR)
+         Localizable.xcstrings'ten derlenen .lproj klasörleriyle sağlanır.
+         Liste project.yml knownRegions ile aynı kalmalı. -->
     <key>CFBundleDevelopmentRegion</key>
     <string>tr</string>
     <key>CFBundleLocalizations</key>
     <array>
         <string>tr</string>
         <string>en</string>
+        <string>de</string>
+        <string>es</string>
+        <string>fr</string>
+        <string>pt-BR</string>
     </array>
     <key>CFBundleExecutable</key>
     <string>StatusAppBar</string>

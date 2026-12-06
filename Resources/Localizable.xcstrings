@@ -4,10 +4,34 @@
     "\nEn çok CPU: %@ %%%ld": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nHöchste CPU: %@ %ld %%"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "\nTop CPU: %@ %%%ld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nMás CPU: %@ %ld %%"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nPlus de CPU : %@ %ld %%"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nMais CPU: %@ %ld%%"
           }
         }
       }
@@ -15,10 +39,34 @@
     "\nEn çok RAM: %@ · %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nHöchster RAM: %@ · %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "\nMost RAM: %@ · %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nMás RAM: %@ · %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nPlus de RAM : %@ · %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nMais RAM: %@ · %@"
           }
         }
       }
@@ -26,10 +74,34 @@
     " Sistem şu an aktif olarak diske takas yapıyor — CPU'nun bir kısmı bu işe gidiyor, fan bu yüzden dönüyor.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " Das System lagert gerade aktiv auf die Festplatte aus — ein Teil der CPU geht dafür drauf, deshalb dreht der Lüfter."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": " The system is actively paging to disk right now — part of the CPU goes to that work, which is why the fan is spinning."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " El sistema está paginando activamente al disco — parte de la CPU se dedica a ello, por eso gira el ventilador."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " Le système pagine activement sur le disque — une partie du processeur y est consacrée, c'est pourquoi le ventilateur tourne."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " O sistema está paginando ativamente para o disco — parte da CPU vai para esse trabalho, por isso a ventoinha está girando."
           }
         }
       }
@@ -37,7 +109,31 @@
     " · RAM %@/%@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · RAM %@/%@"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · RAM %@/%@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · RAM %@/%@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · RAM %@/%@"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": " · RAM %@/%@"
@@ -48,7 +144,31 @@
     " · WindowServer %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · WindowServer %@"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · WindowServer %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · WindowServer %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · WindowServer %@"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": " · WindowServer %@"
@@ -59,10 +179,34 @@
     " · kernel_task %%%.0f": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · kernel_task %.0f %%"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": " · kernel_task %%%.0f"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · kernel_task %.0f %%"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · kernel_task %.0f %%"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · kernel_task %.0f%%"
           }
         }
       }
@@ -70,10 +214,34 @@
     " · swap %%%ld": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · Swap %ld %%"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": " · swap %%%ld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · swap %ld %%"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · swap %ld %%"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · swap %ld%%"
           }
         }
       }
@@ -81,10 +249,34 @@
     " · sıkıştırılmış %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · komprimiert %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": " · compressed %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · comprimida %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · compressée %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · comprimida %@"
           }
         }
       }
@@ -92,10 +284,34 @@
     " · tahmini %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · ca. %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": " · est. %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · aprox. %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · env. %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · aprox. %@"
           }
         }
       }
@@ -103,10 +319,34 @@
     "%.1f W · pil %%%.0f": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f W · Batterie %.0f %%"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%.1f W · battery %%%.0f"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f W · batería %.0f %%"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f W · batterie %.0f %%"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f W · bateria %.0f%%"
           }
         }
       }
@@ -114,10 +354,34 @@
     "%@ %%%ld CPU": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %ld %% CPU"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ %%%ld CPU"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %ld %% CPU"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %ld %% CPU"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %ld%% CPU"
           }
         }
       }
@@ -125,10 +389,34 @@
     "%@ (PID %d) — SIGTERM gönderilecek. Kaydedilmemiş işler kaybolabilir.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (PID %d) — SIGTERM wird gesendet. Nicht gesicherte Arbeit kann verloren gehen."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ (PID %d) — SIGTERM will be sent. Unsaved work may be lost."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (PID %d) — se enviará SIGTERM. Puede perderse el trabajo no guardado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (PID %d) — SIGTERM va être envoyé. Le travail non enregistré peut être perdu."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (PID %d) — SIGTERM será enviado. Trabalhos não salvos podem ser perdidos."
           }
         }
       }
@@ -136,10 +424,34 @@
     "%@ ayarlanmamış — \"Raporu kopyala\" ile tam teşhis metnini alıp istediğin yere yapıştırabilirsin.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ist nicht eingerichtet — kopiere mit \"Bericht kopieren\" den vollständigen Diagnosetext und füge ihn ein, wo du möchtest."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ is not configured — use \"Copy report\" to copy the full diagnostic text and paste it wherever you like."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ no está configurado — usa \"Copiar informe\" para copiar el texto de diagnóstico completo y pegarlo donde quieras."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ n'est pas configuré — utilisez \"Copier le rapport\" pour copier le texte de diagnostic complet et le coller où vous voulez."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ não está configurado — use \"Copiar relatório\" para copiar o texto de diagnóstico completo e colá-lo onde quiser."
           }
         }
       }
@@ -147,10 +459,34 @@
     "%@ ayarlanmamış — panelde Ayarlar → Derin analiz.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ist nicht eingerichtet — im Panel: Einstellungen → Tiefenanalyse."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ is not configured — in the panel: Settings → Deep analysis."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ no está configurado — en el panel: Ajustes → Análisis profundo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ n'est pas configuré — dans le panneau : Réglages → Analyse approfondie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ não está configurado — no painel: Ajustes → Análise profunda."
           }
         }
       }
@@ -158,10 +494,34 @@
     "%@ normale döndü": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ wieder normal"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ is back to normal"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ha vuelto a la normalidad"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ est revenu à la normale"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ voltou ao normal"
           }
         }
       }
@@ -169,10 +529,34 @@
     "%@ uygulamasını kapatmak en hızlı rahatlama.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ zu beenden bringt am schnellsten Entlastung."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Quitting %@ is the fastest relief."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar %@ es el alivio más rápido."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter %@ est le soulagement le plus rapide."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encerrar %@ é o alívio mais rápido."
           }
         }
       }
@@ -180,10 +564,34 @@
     "%ld gündür açık": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seit %ld Tagen eingeschaltet"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Up for %ld days"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encendido desde hace %ld días"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allumé depuis %ld jours"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ligado há %ld dias"
           }
         }
       }
@@ -191,10 +599,34 @@
     "AI bir prosesi sonlandırmak istiyor": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die KI möchte einen Prozess beenden"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "The AI wants to terminate a process"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La IA quiere finalizar un proceso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'IA veut arrêter un processus"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A IA quer encerrar um processo"
           }
         }
       }
@@ -202,10 +634,34 @@
     "API anahtarı": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API-Schlüssel"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "API key"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clé API"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chave de API"
           }
         }
       }
@@ -213,10 +669,34 @@
     "API anahtarı girilmemiş. Ayarlar → Derin analiz.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API-Schlüssel fehlt. Einstellungen → Tiefenanalyse."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "API key is missing. Settings → Deep analysis."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta la clave de API. Ajustes → Análisis profundo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clé API manquante. Réglages → Analyse approfondie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chave de API ausente. Ajustes → Análise profunda."
           }
         }
       }
@@ -224,10 +704,34 @@
     "Activity Monitor'de aç": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Aktivitätsanzeige öffnen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Open in Activity Monitor"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir en Monitor de Actividad"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir dans Moniteur d'activité"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir no Monitor de Atividade"
           }
         }
       }
@@ -235,10 +739,34 @@
     "Aktif (kernel_task %%%.0f)": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktiv (kernel_task %.0f %%)"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Active (kernel_task %.0f%%)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activo (kernel_task %.0f %%)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actif (kernel_task %.0f %%)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ativo (kernel_task %.0f%%)"
           }
         }
       }
@@ -246,10 +774,34 @@
     "Anahtar bu Mac'te UserDefaults içinde saklanır (şifrelenmez). Analiz yalnızca butona bastığında gönderilir.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Schlüssel wird auf diesem Mac in UserDefaults gespeichert (unverschlüsselt). Die Analyse wird nur gesendet, wenn du auf die Schaltfläche klickst."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "The key is stored in UserDefaults on this Mac (unencrypted). Analysis is sent only when you press the button."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La clave se guarda en UserDefaults en este Mac (sin cifrar). El análisis solo se envía cuando pulsas el botón."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La clé est stockée dans UserDefaults sur ce Mac (non chiffrée). L'analyse n'est envoyée que lorsque vous cliquez sur le bouton."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A chave é armazenada no UserDefaults deste Mac (sem criptografia). A análise só é enviada quando você clica no botão."
           }
         }
       }
@@ -257,10 +809,34 @@
     "Analiz ediliyor…": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird analysiert…"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Analyzing…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizando…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyse en cours…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analisando…"
           }
         }
       }
@@ -268,10 +844,34 @@
     "Anthropic API anahtarı girilmemiş. Ayarlar → Derin analiz.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anthropic-API-Schlüssel fehlt. Einstellungen → Tiefenanalyse."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Anthropic API key is missing. Settings → Deep analysis."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta la clave de API de Anthropic. Ajustes → Análisis profundo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clé API Anthropic manquante. Réglages → Analyse approfondie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chave de API da Anthropic ausente. Ajustes → Análise profunda."
           }
         }
       }
@@ -279,10 +879,34 @@
     "Açık uygulamaları azalt.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schließe einige geöffnete Apps."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Reduce the number of open apps."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reduce el número de apps abiertas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réduisez le nombre d'apps ouvertes."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reduza o número de apps abertos."
           }
         }
       }
@@ -290,10 +914,34 @@
     "Açılışta başlat": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bei der Anmeldung starten"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Launch at login"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir al iniciar sesión"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir à la connexion"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir ao iniciar sessão"
           }
         }
       }
@@ -301,10 +949,34 @@
     "Bağlantı kuruldu ama model listesi boş.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbunden, aber die Modellliste ist leer."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Connected, but the model list is empty."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado, pero la lista de modelos está vacía."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecté, mais la liste des modèles est vide."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado, mas a lista de modelos está vazia."
           }
         }
       }
@@ -312,10 +984,34 @@
     "Bekleme": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abklingzeit"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Cooldown"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espera"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Délai"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo"
           }
         }
       }
@@ -323,10 +1019,34 @@
     "Bellek baskısı": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicherdruck"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Memory pressure"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presión de memoria"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pression sur la mémoire"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pressão de memória"
           }
         }
       }
@@ -334,10 +1054,34 @@
     "Bellek baskısı (swap)": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicherdruck (Swap)"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Memory pressure (swap)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presión de memoria (swap)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pression sur la mémoire (swap)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pressão de memória (swap)"
           }
         }
       }
@@ -345,10 +1089,34 @@
     "Bildirim ayarları": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitteilungseinstellungen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Notification settings"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes de notificaciones"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages des notifications"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes de notificações"
           }
         }
       }
@@ -356,10 +1124,34 @@
     "Bildirim durumu bilinmiyor": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitteilungsstatus unbekannt"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Notification status unknown"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado de las notificaciones desconocido"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "État des notifications inconnu"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status das notificações desconhecido"
           }
         }
       }
@@ -367,10 +1159,34 @@
     "Bildirim izni alınamadı — yedek yol kullanılıyor": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitteilungsberechtigung nicht erhalten — Ausweichweg wird verwendet"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Could not obtain notification permission — using the fallback path"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo obtener el permiso de notificaciones — usando la vía alternativa"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'obtenir l'autorisation des notifications — utilisation de la voie de secours"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível obter a permissão de notificações — usando o caminho alternativo"
           }
         }
       }
@@ -378,10 +1194,34 @@
     "Bildirim izni bekleniyor": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warte auf Mitteilungsberechtigung"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Waiting for notification permission"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperando el permiso de notificaciones"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En attente de l'autorisation des notifications"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aguardando a permissão de notificações"
           }
         }
       }
@@ -389,10 +1229,34 @@
     "Bildirim izni kapalı — Sistem Ayarları → Bildirimler'den aç": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitteilungen sind deaktiviert — aktiviere sie unter Systemeinstellungen → Mitteilungen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Notification permission is off — enable it in System Settings → Notifications"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El permiso de notificaciones está desactivado — actívalo en Ajustes del Sistema → Notificaciones"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les notifications sont désactivées — activez-les dans Réglages Système → Notifications"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A permissão de notificações está desativada — ative-a em Ajustes do Sistema → Notificações"
           }
         }
       }
@@ -400,10 +1264,34 @@
     "Bildirimler açık": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitteilungen aktiviert"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Notifications enabled"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notificaciones activadas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications activées"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notificações ativadas"
           }
         }
       }
@@ -411,10 +1299,34 @@
     "Bilerek çalıştırmadıysan kapat. Emülatör/simülatör, izleyici (watch) süreçleri ve takılmış build'ler en sık sebepler.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn du ihn nicht absichtlich gestartet hast, beende ihn. Emulatoren/Simulatoren, Watcher-Prozesse und hängende Builds sind die häufigsten Ursachen."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "If you didn't run it on purpose, quit it. Emulators/simulators, watcher processes and stuck builds are the most common causes."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si no lo ejecutaste a propósito, ciérralo. Emuladores/simuladores, procesos watcher y builds atascados son las causas más comunes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si vous ne l'avez pas lancé volontairement, quittez-le. Émulateurs/simulateurs, processus de surveillance (watch) et builds bloqués sont les causes les plus fréquentes."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se você não o executou de propósito, encerre-o. Emuladores/simuladores, processos watcher e builds travados são as causas mais comuns."
           }
         }
       }
@@ -422,10 +1334,34 @@
     "Bilinmiyor": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekannt"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Unknown"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desconocido"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inconnu"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desconhecido"
           }
         }
       }
@@ -433,10 +1369,34 @@
     "Boştaki bir MacBook 3-8 W çeker. Bu seviye arka planda ağır bir iş olduğunu gösterir — en çok CPU kullanan prosesle başla.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein MacBook im Leerlauf zieht 3-8 W. Dieser Wert deutet auf schwere Hintergrundarbeit hin — beginne mit dem Prozess mit der höchsten CPU-Last."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "An idle MacBook draws 3-8 W. This level means heavy background work — start with the process using the most CPU."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un MacBook en reposo consume 3-8 W. Este nivel indica trabajo pesado en segundo plano — empieza por el proceso que más CPU usa."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un MacBook au repos consomme 3-8 W. Ce niveau indique une tâche lourde en arrière-plan — commencez par le processus qui utilise le plus de CPU."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um MacBook ocioso consome 3-8 W. Este nível indica trabalho pesado em segundo plano — comece pelo processo que mais usa CPU."
           }
         }
       }
@@ -444,10 +1404,34 @@
     "Bundle dışı çalışıyor — yedek yol kullanılıyor": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läuft ohne Bundle — Ausweichweg wird verwendet"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Running without a bundle — using the fallback path"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecutándose sin bundle — usando la vía alternativa"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécution sans bundle — utilisation de la voie de secours"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Executando sem bundle — usando o caminho alternativo"
           }
         }
       }
@@ -455,10 +1439,34 @@
     "Bunu gördüysen uyarı zinciri çalışıyor.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn du das siehst, funktioniert die Warnkette."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "If you can see this, the alert pipeline is working."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si ves esto, la cadena de alertas funciona."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si vous voyez ceci, la chaîne d'alertes fonctionne."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se você está vendo isto, a cadeia de alertas está funcionando."
           }
         }
       }
@@ -466,10 +1474,34 @@
     "CPU canavarı": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CPU-Fresser"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "CPU hog"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acaparador de CPU"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gourmand en CPU"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devorador de CPU"
           }
         }
       }
@@ -477,10 +1509,34 @@
     "CPU eşiği": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CPU-Schwelle"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "CPU threshold"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umbral de CPU"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seuil CPU"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite de CPU"
           }
         }
       }
@@ -488,10 +1544,34 @@
     "Claude boş yanıt döndü.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude hat eine leere Antwort zurückgegeben."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Claude returned an empty response."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude devolvió una respuesta vacía."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude a renvoyé une réponse vide."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude retornou uma resposta vazia."
           }
         }
       }
@@ -499,10 +1579,34 @@
     "Claude hatası (%ld): %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude-Fehler (%ld): %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Claude error (%ld): %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error de Claude (%ld): %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreur Claude (%ld) : %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erro do Claude (%ld): %@"
           }
         }
       }
@@ -510,10 +1614,34 @@
     "Dar": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kompakt"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Compact"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compacto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compact"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compacto"
           }
         }
       }
@@ -521,7 +1649,31 @@
     "Demo": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Démo"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Demo"
@@ -532,10 +1684,34 @@
     "Demo dene": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo testen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Try the demo"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probar la demo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Essayer la démo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Experimentar a demo"
           }
         }
       }
@@ -543,10 +1719,34 @@
     "Demo modu: analiz cihaz üzerinde canlı ölçümden üretilir; anahtar veya bağlantı gerektirmez.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo-Modus: Die Analyse wird auf dem Gerät aus Live-Messwerten erzeugt; kein Schlüssel und keine Verbindung nötig."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Demo mode: the analysis is generated on-device from live measurements; no key or connection needed."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo demo: el análisis se genera en el dispositivo a partir de mediciones en vivo; no requiere clave ni conexión."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode démo : l'analyse est générée sur l'appareil à partir de mesures en direct ; aucune clé ni connexion requise."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo demo: a análise é gerada no dispositivo a partir de medições ao vivo; não requer chave nem conexão."
           }
         }
       }
@@ -554,10 +1754,34 @@
     "Derin analiz": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiefenanalyse"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Deep analysis"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Análisis profundo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyse approfondie"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Análise profunda"
           }
         }
       }
@@ -565,10 +1789,34 @@
     "Derin analiz (AI)": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiefenanalyse (KI)"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Deep analysis (AI)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Análisis profundo (IA)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyse approfondie (IA)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Análise profunda (IA)"
           }
         }
       }
@@ -576,10 +1824,34 @@
     "Doğrula ve modelleri getir": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfen und Modelle laden"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Validate & fetch models"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Validar y obtener modelos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valider et récupérer les modèles"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Validar e obter modelos"
           }
         }
       }
@@ -587,7 +1859,31 @@
     "Durum": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "État"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Status"
@@ -598,10 +1894,34 @@
     "Durum düzeldi.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Zustand hat sich normalisiert."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "The condition has cleared."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La situación se ha resuelto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La situation est rétablie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A condição foi resolvida."
           }
         }
       }
@@ -609,10 +1929,34 @@
     "Düşünüyor…": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denkt nach…"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Thinking…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pensando…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réflexion…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pensando…"
           }
         }
       }
@@ -620,10 +1964,34 @@
     "En olası neden: %@ (%%%ld CPU)": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wahrscheinlichste Ursache: %@ (%ld %% CPU)"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Most likely cause: %@ (%ld%% CPU)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Causa más probable: %@ (%ld %% de CPU)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cause la plus probable : %@ (%ld %% CPU)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Causa mais provável: %@ (%ld%% de CPU)"
           }
         }
       }
@@ -631,10 +1999,34 @@
     "En olası neden: bellek baskısı — takas trafiği yoğun (dolaylı)": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wahrscheinlichste Ursache: Speicherdruck — starker Swap-Verkehr (indirekt)"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Most likely cause: memory pressure — heavy swap traffic (indirect)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Causa más probable: presión de memoria — tráfico de swap intenso (indirecto)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cause la plus probable : pression sur la mémoire — fort trafic de swap (indirect)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Causa mais provável: pressão de memória — tráfego de swap intenso (indireto)"
           }
         }
       }
@@ -642,10 +2034,34 @@
     "En olası neden: şarj — güç girişi ısı üretir": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wahrscheinlichste Ursache: Laden — die Stromzufuhr erzeugt Wärme"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Most likely cause: charging — power input generates heat"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Causa más probable: carga — la entrada de energía genera calor"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cause la plus probable : recharge — l'alimentation génère de la chaleur"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Causa mais provável: carregamento — a entrada de energia gera calor"
           }
         }
       }
@@ -653,10 +2069,34 @@
     "En çok tüketenler": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größte Verbraucher"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Top consumers"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mayores consumidores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus gros consommateurs"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maiores consumidores"
           }
         }
       }
@@ -664,10 +2104,34 @@
     "Gemini API anahtarı girilmemiş. Ayarlar → Derin analiz.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini-API-Schlüssel fehlt. Einstellungen → Tiefenanalyse."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Gemini API key is missing. Settings → Deep analysis."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta la clave de API de Gemini. Ajustes → Análisis profundo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clé API Gemini manquante. Réglages → Analyse approfondie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chave de API do Gemini ausente. Ajustes → Análise profunda."
           }
         }
       }
@@ -675,10 +2139,34 @@
     "Gemini boş yanıt döndü.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini hat eine leere Antwort zurückgegeben."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Gemini returned an empty response."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini devolvió una respuesta vacía."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini a renvoyé une réponse vide."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini retornou uma resposta vazia."
           }
         }
       }
@@ -686,10 +2174,34 @@
     "Gemini hatası (%ld): %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini-Fehler (%ld): %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Gemini error (%ld): %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error de Gemini (%ld): %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreur Gemini (%ld) : %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erro do Gemini (%ld): %@"
           }
         }
       }
@@ -697,10 +2209,34 @@
     "Genişlik": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Breite"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Width"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancho"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largeur"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largura"
           }
         }
       }
@@ -708,10 +2244,34 @@
     "Güncel durum": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktueller Status"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Current status"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado actual"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "État actuel"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status atual"
           }
         }
       }
@@ -719,10 +2279,34 @@
     "Ilıman": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mäßig"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Fair"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moderado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modéré"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moderado"
           }
         }
       }
@@ -730,10 +2314,34 @@
     "Kritik": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kritisch"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Critical"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crítico"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Critique"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crítico"
           }
         }
       }
@@ -741,10 +2349,34 @@
     "Kritik uyarılarda ses": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton bei kritischen Warnungen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Sound on critical alerts"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonido en alertas críticas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son pour les alertes critiques"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Som em alertas críticos"
           }
         }
       }
@@ -752,10 +2384,34 @@
     "Menu bar'da göster": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In der Menüleiste anzeigen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Show in menu bar"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar en la barra de menús"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher dans la barre des menus"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar na barra de menus"
           }
         }
       }
@@ -763,10 +2419,34 @@
     "Model": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modell"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Model"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modèle"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo"
           }
         }
       }
@@ -774,10 +2454,34 @@
     "Model boş yanıt döndü.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Modell hat eine leere Antwort zurückgegeben."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "The model returned an empty response."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modelo devolvió una respuesta vacía."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le modèle a renvoyé une réponse vide."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O modelo retornou uma resposta vazia."
           }
         }
       }
@@ -785,10 +2489,34 @@
     "Model seçilmemiş — Ayarlar → Derin analiz'den \"Doğrula\" ile listeyi çekip seç.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Modell ausgewählt — lade unter Einstellungen → Tiefenanalyse mit \"Prüfen\" die Liste und wähle eines aus."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "No model selected — in Settings → Deep analysis, use \"Validate\" to fetch the list and pick one."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay ningún modelo seleccionado — en Ajustes → Análisis profundo, usa \"Validar\" para obtener la lista y elige uno."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun modèle sélectionné — dans Réglages → Analyse approfondie, utilisez \"Valider\" pour récupérer la liste et choisissez-en un."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum modelo selecionado — em Ajustes → Análise profunda, use \"Validar\" para obter a lista e escolha um."
           }
         }
       }
@@ -796,10 +2524,34 @@
     "Neden": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ursache"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Cause"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Causa"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cause"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Causa"
           }
         }
       }
@@ -807,10 +2559,34 @@
     "Neden belirlenemedi — GPU yükü bu uygulamadan ölçülemiyor": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ursache unklar — GPU-Last kann von dieser App nicht gemessen werden"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Cause undetermined — GPU load cannot be measured from this app"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Causa no determinada — esta app no puede medir la carga de la GPU"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cause indéterminée — la charge GPU ne peut pas être mesurée par cette app"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Causa indeterminada — a carga da GPU não pode ser medida por este app"
           }
         }
       }
@@ -818,10 +2594,34 @@
     "Nokta": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punkt"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Dot"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Point"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponto"
           }
         }
       }
@@ -829,7 +2629,31 @@
     "Normal": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Normal"
@@ -840,7 +2664,31 @@
     "Otomatik": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Auto"
@@ -851,10 +2699,34 @@
     "PID %d kopyala": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PID %d kopieren"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Copy PID %d"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar PID %d"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copier le PID %d"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar PID %d"
           }
         }
       }
@@ -862,10 +2734,34 @@
     "Pil %.0f W çekiyor": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batterie liefert %.0f W"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Battery drawing %.0f W"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La batería consume %.0f W"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La batterie débite %.0f W"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bateria consumindo %.0f W"
           }
         }
       }
@@ -873,10 +2769,34 @@
     "Pil tüketimi": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batterieverbrauch"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Battery drain"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumo de batería"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Décharge de la batterie"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumo de bateria"
           }
         }
       }
@@ -884,10 +2804,34 @@
     "Pil çekişi": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batterieentnahme"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Battery draw"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descarga de la batería"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Débit de la batterie"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descarga da bateria"
           }
         }
       }
@@ -895,10 +2839,34 @@
     "Raporu kopyala": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bericht kopieren"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Copy report"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar informe"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copier le rapport"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar relatório"
           }
         }
       }
@@ -906,10 +2874,34 @@
     "Reddet": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ablehnen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Deny"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechazar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refuser"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recusar"
           }
         }
       }
@@ -917,10 +2909,34 @@
     "Sen": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "You"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tú"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você"
           }
         }
       }
@@ -928,10 +2944,34 @@
     "Sistem anlık görüntüsü gönderildi": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System-Momentaufnahme gesendet"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "System snapshot sent"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantánea del sistema enviada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantané du système envoyé"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instantâneo do sistema enviado"
           }
         }
       }
@@ -939,10 +2979,34 @@
     "Sistem kendini kısıyor. Havalandırmayı kontrol et, ağır süreçleri duraklat.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das System drosselt sich selbst. Prüfe die Belüftung und pausiere rechenintensive Prozesse."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "The system is throttling itself. Check ventilation and pause heavy processes."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El sistema se está limitando. Revisa la ventilación y pausa los procesos pesados."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le système se bride lui-même. Vérifiez la ventilation et mettez en pause les processus lourds."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O sistema está se limitando. Verifique a ventilação e pause os processos pesados."
           }
         }
       }
@@ -950,10 +3014,34 @@
     "Sohbet açık — %ld mesaj": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat offen — %ld Nachrichten"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Chat open — %ld messages"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat abierto — %ld mensajes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discussion ouverte — %ld messages"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat aberto — %ld mensagens"
           }
         }
       }
@@ -961,10 +3049,34 @@
     "Sohbeti aç": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat öffnen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Open chat"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir chat"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir la discussion"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir chat"
           }
         }
       }
@@ -972,10 +3084,34 @@
     "Sonlandır": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prozess beenden"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Terminate"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finalizar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encerrar"
           }
         }
       }
@@ -983,10 +3119,34 @@
     "Soğutma": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kühlung"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Cooling"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refrigeración"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refroidissement"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resfriamento"
           }
         }
       }
@@ -994,10 +3154,34 @@
     "StatusAppBar test bildirimi": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StatusAppBar-Testmitteilung"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "StatusAppBar test notification"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notificación de prueba de StatusAppBar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notification de test StatusAppBar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notificação de teste do StatusAppBar"
           }
         }
       }
@@ -1005,10 +3189,34 @@
     "Sunucu adresi": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serveradresse"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Server address"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirección del servidor"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresse du serveur"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Endereço do servidor"
           }
         }
       }
@@ -1016,10 +3224,34 @@
     "Sunucu hatası (%ld): %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serverfehler (%ld): %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Server error (%ld): %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error del servidor (%ld): %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreur du serveur (%ld) : %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erro do servidor (%ld): %@"
           }
         }
       }
@@ -1027,10 +3259,34 @@
     "Sunucuya ulaşılamadı (%@). Ollama / LM Studio çalışıyor mu?": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server nicht erreichbar (%@). Läuft Ollama / LM Studio?"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Server unreachable (%@). Is Ollama / LM Studio running?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede acceder al servidor (%@). ¿Está en ejecución Ollama / LM Studio?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serveur injoignable (%@). Ollama / LM Studio est-il lancé ?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servidor inacessível (%@). O Ollama / LM Studio está em execução?"
           }
         }
       }
@@ -1038,10 +3294,34 @@
     "Swap %%%ld dolu": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap zu %ld %% belegt"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Swap %%%ld full"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap al %ld %%"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap plein à %ld %%"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap %ld%% cheio"
           }
         }
       }
@@ -1049,7 +3329,31 @@
     "Swap %@ / %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap %@ / %@"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap %@ / %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap %@ / %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap %@ / %@"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Swap %@ / %@"
@@ -1060,10 +3364,34 @@
     "Swap eşiği": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap-Schwelle"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Swap threshold"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umbral de swap"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seuil de swap"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite de swap"
           }
         }
       }
@@ -1071,7 +3399,31 @@
     "Sıkışık": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kompr."
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compr."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compr."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compr."
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Compr."
@@ -1082,10 +3434,34 @@
     "Takas": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap-E/A"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Swap I/O"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E/S de swap"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E/S swap"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E/S de swap"
           }
         }
       }
@@ -1093,10 +3469,34 @@
     "Takip sorusu sor…": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folgefrage stellen…"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Ask a follow-up…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz una pregunta de seguimiento…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poser une question de suivi…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faça uma pergunta de acompanhamento…"
           }
         }
       }
@@ -1104,10 +3504,34 @@
     "Tam": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voll"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Full"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complet"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completo"
           }
         }
       }
@@ -1115,10 +3539,34 @@
     "Tekrar dene": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut versuchen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Retry"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reintentar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réessayer"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tentar novamente"
           }
         }
       }
@@ -1126,10 +3574,34 @@
     "Temizle": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Löschen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Clear"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Effacer"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpar"
           }
         }
       }
@@ -1137,10 +3609,34 @@
     "Termal / kernel_task": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thermik / kernel_task"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Thermal / kernel_task"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Térmico / kernel_task"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thermique / kernel_task"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Térmico / kernel_task"
           }
         }
       }
@@ -1148,10 +3644,34 @@
     "Termal baskı": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thermischer Druck"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Thermal pressure"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presión térmica"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pression thermique"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pressão térmica"
           }
         }
       }
@@ -1159,10 +3679,34 @@
     "Termal baskı yok": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein thermischer Druck"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "No thermal pressure"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin presión térmica"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune pression thermique"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem pressão térmica"
           }
         }
       }
@@ -1170,10 +3714,34 @@
     "Termal baskı: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thermischer Druck: %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Thermal pressure: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presión térmica: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pression thermique : %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pressão térmica: %@"
           }
         }
       }
@@ -1181,10 +3749,34 @@
     "Termal durum: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thermischer Zustand: %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Thermal state: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado térmico: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "État thermique : %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado térmico: %@"
           }
         }
       }
@@ -1192,10 +3784,34 @@
     "Test bildirimi gönder": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testmitteilung senden"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Send test notification"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar notificación de prueba"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer une notification de test"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar notificação de teste"
           }
         }
       }
@@ -1203,10 +3819,34 @@
     "Uptime %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laufzeit %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Uptime %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo activo %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durée d'activité %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo ligado %@"
           }
         }
       }
@@ -1214,10 +3854,34 @@
     "Uyarıları aç": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warnungen aktivieren"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Enable alerts"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activar alertas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activer les alertes"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ativar alertas"
           }
         }
       }
@@ -1225,10 +3889,34 @@
     "Uzun uptime": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lange Laufzeit"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Long uptime"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo activo prolongado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Longue durée d'activité"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo ligado prolongado"
           }
         }
       }
@@ -1236,10 +3924,34 @@
     "WindowServer belleği şişti": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WindowServer-Speicher ist aufgebläht"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "WindowServer memory has ballooned"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La memoria de WindowServer se ha disparado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mémoire de WindowServer a explosé"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A memória do WindowServer inchou"
           }
         }
       }
@@ -1247,10 +3959,34 @@
     "Yanıt engellendi: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antwort blockiert: %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Response blocked: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respuesta bloqueada: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réponse bloquée : %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resposta bloqueada: %@"
           }
         }
       }
@@ -1258,10 +3994,34 @@
     "Yazışmayı kopyala": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verlauf kopieren"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Copy transcript"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar conversación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copier la conversation"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar conversa"
           }
         }
       }
@@ -1269,10 +4029,34 @@
     "Yeni analiz": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Analyse"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "New analysis"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevo análisis"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvelle analyse"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nova análise"
           }
         }
       }
@@ -1280,10 +4064,34 @@
     "Yeniden başlatmak swap'i sıfırlar ve birikmiş bellek sızıntılarını temizler. Tek adımda en büyük kazanç budur.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Neustart setzt den Swap zurück und beseitigt angesammelte Speicherlecks. Das ist der größte Gewinn in einem Schritt."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Restarting resets swap and clears accumulated memory leaks. It is the biggest win in a single step."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar restablece el swap y elimina las fugas de memoria acumuladas. Es la mayor mejora en un solo paso."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redémarrer réinitialise le swap et élimine les fuites de mémoire accumulées. C'est le gain le plus important en une seule étape."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar zera o swap e elimina vazamentos de memória acumulados. É o maior ganho em um único passo."
           }
         }
       }
@@ -1291,10 +4099,34 @@
     "Yerel sunucu: sistem verisi bu Mac'ten çıkmaz. Analiz yalnızca butona bastığında gönderilir.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokaler Server: Systemdaten verlassen diesen Mac nicht. Die Analyse wird nur gesendet, wenn du auf die Schaltfläche klickst."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Local server: system data never leaves this Mac. Analysis is sent only when you press the button."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servidor local: los datos del sistema no salen de este Mac. El análisis solo se envía cuando pulsas el botón."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serveur local : les données système ne quittent jamais ce Mac. L'analyse n'est envoyée que lorsque vous cliquez sur le bouton."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servidor local: os dados do sistema não saem deste Mac. A análise só é enviada quando você clica no botão."
           }
         }
       }
@@ -1302,10 +4134,34 @@
     "Yüksek": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoch"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "High"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Élevé"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alto"
           }
         }
       }
@@ -1313,10 +4169,34 @@
     "deşarj": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "entlädt"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "discharging"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "descargando"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "en décharge"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "descarregando"
           }
         }
       }
@@ -1324,7 +4204,31 @@
     "dk": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Min."
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "min"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "min"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "min"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "min"
@@ -1335,10 +4239,34 @@
     "gün": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tage"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "days"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "días"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jours"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dias"
           }
         }
       }
@@ -1346,10 +4274,34 @@
     "kernel_task %%%.0f CPU": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kernel_task %.0f %% CPU"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "kernel_task %%%.0f CPU"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kernel_task %.0f %% CPU"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kernel_task %.0f %% CPU"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kernel_task %.0f%% CPU"
           }
         }
       }
@@ -1357,10 +4309,34 @@
     "kernel_task yükseldi — genelde yoğun disk I/O ya da bellek baskısının belirtisi.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kernel_task ist gestiegen — meist ein Zeichen für hohe Festplatten-E/A oder Speicherdruck."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "kernel_task spiked — usually a sign of heavy disk I/O or memory pressure."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kernel_task se ha disparado — suele indicar mucha E/S de disco o presión de memoria."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kernel_task a grimpé — généralement signe d'E/S disque intenses ou de pression sur la mémoire."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kernel_task subiu — geralmente sinal de E/S de disco intensa ou pressão de memória."
           }
         }
       }
@@ -1368,10 +4344,34 @@
     "kernel_task yükü sıcaklıktan değil bellek sıkıştırmasından geliyor. Çözüm soğutma değil: RAM boşalt.": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die kernel_task-Last kommt von der Speicherkomprimierung, nicht von Hitze. Die Lösung ist nicht Kühlung: Gib RAM frei."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "The kernel_task load comes from memory compression, not heat. The fix is not cooling: free up RAM."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La carga de kernel_task viene de la compresión de memoria, no del calor. La solución no es refrigerar: libera RAM."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La charge de kernel_task vient de la compression mémoire, pas de la chaleur. La solution n'est pas le refroidissement : libérez de la RAM."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A carga do kernel_task vem da compressão de memória, não do calor. A solução não é resfriar: libere RAM."
           }
         }
       }
@@ -1379,10 +4379,34 @@
     "macOS bildirim izni vermedi — yedek yol (Script Editor) kullanılıyor": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS hat die Mitteilungsberechtigung verweigert — Ausweichweg (Skripteditor) wird verwendet"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "macOS denied notification permission — using the fallback path (Script Editor)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS denegó el permiso de notificaciones — usando la vía alternativa (Editor de Scripts)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS a refusé l'autorisation des notifications — utilisation de la voie de secours (Éditeur de script)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O macOS negou a permissão de notificações — usando o caminho alternativo (Editor de Scripts)"
           }
         }
       }
@@ -1390,10 +4414,34 @@
     "Çekiş": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbrauch"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Draw"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Débit"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumo"
           }
         }
       }
@@ -1401,10 +4449,34 @@
     "Ölçülüyor…": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird gemessen…"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Measuring…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midiendo…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mesure en cours…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medindo…"
           }
         }
       }
@@ -1412,10 +4484,34 @@
     "Örnek Emülatör": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beispiel-Emulator"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Sample Emulator"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emulador de ejemplo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Émulateur d'exemple"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emulador de exemplo"
           }
         }
       }
@@ -1423,10 +4519,34 @@
     "Örnek Tarayıcı": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beispiel-Browser"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Sample Browser"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegador de ejemplo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigateur d'exemple"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegador de exemplo"
           }
         }
       }
@@ -1434,10 +4554,34 @@
     "İkonları göster": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbole anzeigen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Show icons"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar iconos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher les icônes"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar ícones"
           }
         }
       }
@@ -1445,10 +4589,34 @@
     "şarj": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lädt"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "charging"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cargando"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "en charge"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "carregando"
           }
         }
       }
@@ -1456,10 +4624,34 @@
     "≈%.1f çekirdek (toplam %d) · %@ · PID %d": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈%.1f Kerne (von %d) · %@ · PID %d"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "≈%.1f cores (of %d) · %@ · PID %d"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈%.1f núcleos (de %d) · %@ · PID %d"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈%.1f cœurs (sur %d) · %@ · PID %d"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈%.1f núcleos (de %d) · %@ · PID %d"
           }
         }
       }
@@ -1467,22 +4659,69 @@
     "✓ %ld model bulundu": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✓ %ld Modelle gefunden"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "✓ %ld models found"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✓ %ld modelos encontrados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✓ %ld modèles trouvés"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "✓ %ld modelos encontrados"
+          }
         }
       }
-    }
-,
+    },
     "Yenileme": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisierung"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Refresh"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualización"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualisation"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualização"
           }
         }
       }
@@ -1490,7 +4729,31 @@
     "Toplam": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesamt"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Total"
@@ -1501,10 +4764,34 @@
     "Yük": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Load"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carga"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charge"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carga"
           }
         }
       }
@@ -1512,10 +4799,34 @@
     "Bellek": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicher"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Memory"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memoria"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mémoire"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memória"
           }
         }
       }
@@ -1523,10 +4834,34 @@
     "Kullanılan": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belegt"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Used"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisée"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usada"
           }
         }
       }
@@ -1534,10 +4869,34 @@
     "Boş": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frei"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Free"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libre"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libre"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Livre"
           }
         }
       }
@@ -1545,10 +4904,34 @@
     "Veri yok": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Daten"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "No data"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin datos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune donnée"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem dados"
           }
         }
       }
@@ -1556,10 +4939,34 @@
     "Okuma": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Read"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lectura"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lecture"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leitura"
           }
         }
       }
@@ -1567,10 +4974,34 @@
     "Yazma": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreiben"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Write"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escritura"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écriture"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gravação"
           }
         }
       }
@@ -1578,10 +5009,34 @@
     "Güç": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energie"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Power"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energía"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alimentation"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energia"
           }
         }
       }
@@ -1589,10 +5044,34 @@
     "Seviye": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladestand"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Level"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nivel"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niveau"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nível"
           }
         }
       }
@@ -1600,10 +5079,34 @@
     "Giriş": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingang"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Input"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrée"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada"
           }
         }
       }
@@ -1611,10 +5114,34 @@
     "Pil": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batterie"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Battery"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batería"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batterie"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bateria"
           }
         }
       }
@@ -1622,10 +5149,34 @@
     "Pil yok": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Batterie"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "No battery"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin batería"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas de batterie"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem bateria"
           }
         }
       }
@@ -1633,10 +5184,34 @@
     "Dolu": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geladen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Charged"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chargée"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carregada"
           }
         }
       }
@@ -1644,10 +5219,34 @@
     "Sağlıklı": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesund"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Healthy"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saludable"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sain"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saudável"
           }
         }
       }
@@ -1655,10 +5254,34 @@
     "Orta": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mittel"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Fair"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regular"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moyen"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regular"
           }
         }
       }
@@ -1666,10 +5289,34 @@
     "Zorlanıyor": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überlastet"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Strained"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sous tension"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sobrecarregado"
           }
         }
       }
@@ -1677,10 +5324,34 @@
     "Ağ": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerk"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Network"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réseau"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rede"
           }
         }
       }
@@ -1688,10 +5359,34 @@
     "İndirme": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Down"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bajada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réception"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download"
           }
         }
       }
@@ -1699,10 +5394,34 @@
     "Gönderme": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Up"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subida"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoi"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload"
           }
         }
       }
@@ -1710,10 +5429,34 @@
     "Isı": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatur"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Thermal"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Température"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura"
           }
         }
       }
@@ -1721,10 +5464,34 @@
     "Ani yükselişler": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lastspitzen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Spike log"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pics"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picos"
           }
         }
       }
@@ -1732,10 +5499,34 @@
     "Ayarlar": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Settings"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
           }
         }
       }
@@ -1743,10 +5534,34 @@
     "Çıkış": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beenden"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Quit"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sair"
           }
         }
       }
@@ -1754,10 +5569,34 @@
     "Açık süre": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laufzeit"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Uptime"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo activo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durée d'activité"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo ligado"
           }
         }
       }
@@ -1765,10 +5604,34 @@
     "1 sn": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 s"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "1s"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 s"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 s"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 s"
           }
         }
       }
@@ -1776,10 +5639,34 @@
     "2 sn": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 s"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "2s"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 s"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 s"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 s"
           }
         }
       }
@@ -1787,10 +5674,34 @@
     "5 sn": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 s"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "5s"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 s"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 s"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 s"
           }
         }
       }
@@ -1798,7 +5709,31 @@
     "Takas %": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "Swap"
@@ -1809,10 +5744,34 @@
     "Klasör Analizi": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordneranalyse"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Folder analysis"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Análisis de carpetas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyse des dossiers"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Análise de pastas"
           }
         }
       }
@@ -1820,10 +5779,34 @@
     "Taranıyor...": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird gescannt..."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Scanning..."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escaneando..."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyse en cours..."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificando..."
           }
         }
       }
@@ -1831,10 +5814,34 @@
     "Sensörler": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sensoren"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Sensors"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sensores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capteurs"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sensores"
           }
         }
       }
@@ -1842,10 +5849,34 @@
     "Kullanım": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nutzung"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Usage"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisation"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso"
           }
         }
       }
@@ -1853,10 +5884,34 @@
     "Sağlık Geçmişi": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zustandsverlauf"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Health history"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historial de salud"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historique de santé"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histórico de saúde"
           }
         }
       }
@@ -1864,10 +5919,34 @@
     "Dışa Aktar": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportieren"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Export"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporter"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar"
           }
         }
       }
@@ -1875,10 +5954,34 @@
     "CPU paketi": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CPU-Package"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "CPU package"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encapsulado de CPU"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Boîtier CPU"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encapsulamento da CPU"
           }
         }
       }
@@ -1886,10 +5989,34 @@
     "CPU çekirdek 1": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CPU-Kern 1"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "CPU core 1"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Núcleo de CPU 1"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cœur CPU 1"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Núcleo da CPU 1"
           }
         }
       }
@@ -1897,10 +6024,34 @@
     "CPU çekirdek 2": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CPU-Kern 2"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "CPU core 2"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Núcleo de CPU 2"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cœur CPU 2"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Núcleo da CPU 2"
           }
         }
       }
@@ -1908,10 +6059,34 @@
     "Kablosuz": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drahtlos"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Wireless"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inalámbrico"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sans fil"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem fio"
           }
         }
       }
@@ -1919,10 +6094,34 @@
     "%@ boş": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ frei"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ free"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ libres"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ libres"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ livres"
           }
         }
       }
@@ -1930,10 +6129,34 @@
     "%ldW en fazla": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "max. %ld W"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%ldW max"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld W máx."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld W max"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld W máx."
           }
         }
       }
@@ -1941,10 +6164,34 @@
     "Şarj oluyor · %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lädt · %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Charging · %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando · %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En charge · %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carregando · %@"
           }
         }
       }
@@ -1952,10 +6199,34 @@
     "Adaptörde": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Am Netzteil"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "On AC"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con adaptador"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sur secteur"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na tomada"
           }
         }
       }
@@ -1963,10 +6234,34 @@
     "Pilde · %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batteriebetrieb · %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "On battery · %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con batería · %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sur batterie · %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na bateria · %@"
           }
         }
       }
@@ -1974,10 +6269,34 @@
     "açık %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laufzeit %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "up %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "activo %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "allumé %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ligado %@"
           }
         }
       }
@@ -1985,10 +6304,34 @@
     "%@ · %ld döngü · %.1f°C": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %ld Zyklen · %.1f °C"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ · %ld cycles · %.1f°C"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %ld ciclos · %.1f °C"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %ld cycles · %.1f °C"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %ld ciclos · %.1f °C"
           }
         }
       }
@@ -1996,10 +6339,34 @@
     "Fan %ld": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lüfter %ld"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Fan %ld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ventilador %ld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ventilateur %ld"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ventoinha %ld"
           }
         }
       }
@@ -2007,7 +6374,31 @@
     "%ld RPM": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld U/min"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld RPM"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld RPM"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld tr/min"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "%ld RPM"
@@ -2018,7 +6409,31 @@
     "C%ld": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C%ld"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C%ld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C%ld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C%ld"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "C%ld"
@@ -2029,10 +6444,34 @@
     "az önce": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gerade eben"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "just now"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ahora mismo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "à l'instant"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agora mesmo"
           }
         }
       }
@@ -2040,10 +6479,34 @@
     "%ld dk önce": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor %ld Min."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%ld min ago"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hace %ld min"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "il y a %ld min"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "há %ld min"
           }
         }
       }
@@ -2051,10 +6514,34 @@
     "%ld sa önce": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor %ld Std."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%ld hr ago"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hace %ld h"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "il y a %ld h"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "há %ld h"
           }
         }
       }
@@ -2062,10 +6549,34 @@
     "%ld g önce": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "vor %ld T."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%ld d ago"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hace %ld d"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "il y a %ld j"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "há %ld d"
           }
         }
       }
@@ -2073,10 +6584,34 @@
     "Min: %ld": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Min.: %ld"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Min: %ld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mín.: %ld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Min : %ld"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mín.: %ld"
           }
         }
       }
@@ -2084,10 +6619,34 @@
     "Maks: %ld": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Max.: %ld"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Max: %ld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Máx.: %ld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Max : %ld"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Máx.: %ld"
           }
         }
       }
@@ -2095,10 +6654,34 @@
     "+%ld daha": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%ld weitere"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "+%ld more"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%ld más"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%ld de plus"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%ld mais"
           }
         }
       }
@@ -2106,10 +6689,34 @@
     "%ld çekirdek": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld Kerne"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%ld cores"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld núcleos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld cœurs"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld núcleos"
           }
         }
       }
@@ -2117,7 +6724,31 @@
     "%ldg %ldsa": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld T. %ld Std."
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ldd %ldh"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ldd %ldh"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ldj %ldh"
+          }
+        },
+        "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "%ldd %ldh"
@@ -2128,10 +6759,34 @@
     "%ldsa %lddk": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld Std. %ld Min."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%ldh %ldm"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld h %ld min"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld h %ld min"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld h %ld min"
           }
         }
       }
@@ -2139,10 +6794,34 @@
     "%lddk": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld Min."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "%ldm"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld min"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld min"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld min"
           }
         }
       }

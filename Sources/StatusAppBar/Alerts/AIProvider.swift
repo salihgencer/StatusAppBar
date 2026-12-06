@@ -54,11 +54,39 @@ enum AIProvider: String, CaseIterable, Identifiable {
     }
 }
 
-/// Model tarafı metin dili: uygulama Türkçe çalışıyorsa Türkçe, değilse
-/// İngilizce. Rapor istemi ve araç açıklamaları bunu izler.
+/// Model tarafı metin dili.
+///
+/// Kaynak `Bundle.main.preferredLocalizations` — yani arayüzün o an
+/// çizildiği dil, kullanıcının ham dil listesi değil. İkisi ayrışabilir
+/// (ör. listede önce İtalyanca varsa arayüz geliştirme diline düşer); AI
+/// metni arayüzle aynı dilde kalmazsa 2.1(a) reddindeki dil karışıklığı
+/// sohbet penceresinde geri gelir.
+///
+/// Araç açıklamaları ve araç sonuçları yalnızca modele gider: Türkçe dışı
+/// her dilde İngilizce kalırlar. Kullanıcıya görünen demo metinleri ve
+/// "şu dilde yaz" talimatı ise `language`'i izler.
 enum AILocale {
-    static var isTurkish: Bool {
-        Locale.preferredLanguages.first?.hasPrefix("tr") ?? false
+    enum Language: String {
+        case tr, en, de, es, fr, pt
+    }
+
+    static var language: Language {
+        let code = Bundle.main.preferredLocalizations.first ?? "en"
+        return Language(rawValue: String(code.prefix(2)).lowercased()) ?? .en
+    }
+
+    static var isTurkish: Bool { language == .tr }
+
+    /// İstemdeki "Write in …" talimatı için dilin İngilizce adı.
+    static var englishLanguageName: String {
+        switch language {
+        case .tr: return "Turkish"
+        case .en: return "English"
+        case .de: return "German"
+        case .es: return "Spanish"
+        case .fr: return "French"
+        case .pt: return "Brazilian Portuguese"
+        }
     }
 }
 
