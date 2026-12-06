@@ -1,10 +1,4 @@
-v1.4.0 — Büyük güncelleme:
+v1.5.0 — Yeni diller:
 
-• GPU izleme: Anlık GPU kullanım oranı ve model adı
-• Spike Log: CPU/bellek ani yükselmeleri otomatik kaydeder, sorumlu uygulamayı gösterir
-• Sıcaklık & Fan: SMC sensörlerinden CPU, GPU, pil sıcaklığı ve fan hızları
-• Sağlık Skoru geçmişi: Oturum boyunca performans trendi grafiği
-• Disk Analizi: Herhangi bir klasörü tarayıp en büyük dosya/dizinleri gösterir
-• Dışa Aktarma: Anlık metrikleri CSV veya JSON olarak kaydedin
-• Haftalık AI Raporu: Spike desenleri ve performans trendlerini AI ile analiz edin
-• Dil: Menü çubuğu paneli seçilen dile göre tek dilde gösterilir
+• StatusAppBar artık Almanca, İspanyolca, Fransızca ve Brezilya Portekizcesi ile de kullanılabilir (Türkçe ve İngilizceye ek olarak)
+• Yapay zekâ demo sohbeti ve teşhis raporu da arayüz dilinde yanıt verir

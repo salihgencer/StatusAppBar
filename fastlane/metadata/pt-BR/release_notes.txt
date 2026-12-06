@@ -1,10 +1,4 @@
-v1.4.0 — Grande atualização:
+v1.5.0 — Novos idiomas:
 
-• Monitoramento da GPU: uso da GPU ao vivo e nome do modelo
-• Registro de picos: registra picos repentinos de CPU e memória e mostra o app
-• Temperatura e ventoinhas: temperatura da CPU, GPU e bateria e velocidade das ventoinhas
-• Histórico da pontuação de saúde: tendência de desempenho da sessão
-• Análise de disco: verifique uma pasta e liste os maiores arquivos
-• Exportação: salve as métricas atuais em CSV ou JSON
-• Relatório semanal com IA: padrões de picos e tendências de desempenho
-• Idioma: o painel da barra de menus agora aparece em um só idioma por região
+• O StatusAppBar agora também está disponível em alemão, espanhol, francês e português do Brasil (além de turco e inglês)
+• O chat de demonstração de IA e a análise de diagnóstico agora respondem no idioma da interface

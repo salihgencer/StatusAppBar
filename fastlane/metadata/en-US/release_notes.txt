@@ -1,10 +1,4 @@
-v1.4.0 — Major update:
+v1.5.0 — New languages:
 
-• GPU monitoring: live GPU use and the model name
-• Spike log: records sudden CPU and memory spikes and names the app
-• Temperature and fans: CPU, GPU, battery temperature and fan speed
-• Health score history: a performance trend for the session
-• Disk analysis: scan a folder and list the largest files
-• Export: save the current metrics as CSV or JSON
-• Weekly AI report: spike patterns and performance trends
-• Language: the menu bar panel is now one language per locale
+• StatusAppBar is now also available in German, Spanish, French and Brazilian Portuguese (in addition to Turkish and English)
+• The AI demo chat and the diagnostic analysis now answer in the interface language
