@@ -39,8 +39,8 @@ targets:
         GENERATE_INFOPLIST_FILE: NO
         CODE_SIGN_ENTITLEMENTS: StatusAppBar.entitlements
         CODE_SIGN_STYLE: Automatic
-        # Kerim Öz'ün ücretli takımı (kahve-fali ile aynı).
-        DEVELOPMENT_TEAM: A6R928V6HS
+        # Salih Gencer takımı (App Transfer 2026-12-10).
+        DEVELOPMENT_TEAM: SA32XKTYSQ
         # MAS bayrağı: Gemini derin analiz + sandbox uyumlu yollar bu koşulla
         # derlenir (bkz. Sources/StatusAppBar/BuildVariant.swift).
         SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) MAS"

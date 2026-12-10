@@ -9,7 +9,7 @@
 #
 # Kimlik: ASC API anahtarı ~/.appstoreconnect/config (ASC_KEY_ID/ASC_ISSUER_ID)
 # + ~/.appstoreconnect/private_keys/AuthKey_$ASC_KEY_ID.p8 dosyasından okunur.
-# İmzalama: Kerim Öz'ün ücretli takımı (A6R928V6HS), otomatik imzalama.
+# İmzalama: Salih Gencer takımı (SA32XKTYSQ), otomatik imzalama.
 #
 # NOT: Ücretsiz GitHub sürümü bu hattı KULLANMAZ — o hâlâ build.sh/release.sh
 # ile SwiftPM'den üretilir. Bu lane'ler yalnızca ücretli MAS varyantı içindir
@@ -17,7 +17,7 @@
 
 default_platform(:mac)
 
-TEAM_ID = ENV["APPLE_TEAM_ID"] || "A6R928V6HS"
+TEAM_ID = ENV["APPLE_TEAM_ID"] || "SA32XKTYSQ"
 
 before_all do
   # ASC API anahtarını fastlane'in beklediği env adlarına eşle.
@@ -149,7 +149,7 @@ platform :mac do
     upload_to_app_store(
       api_key: api_key,
       platform: "osx",
-      app_version: "1.5.0",
+      app_version: "1.5.1",
       skip_binary_upload: true,
       skip_screenshots: false,
       overwrite_screenshots: true,
@@ -170,7 +170,7 @@ platform :mac do
     upload_to_app_store(
       api_key: api_key,
       platform: "osx",
-      app_version: "1.5.0",
+      app_version: "1.5.1",
       skip_binary_upload: true,
       skip_metadata: true,
       skip_screenshots: true,
@@ -185,8 +185,8 @@ platform :mac do
         content_rights_has_rights: true
       },
       app_review_information: {
-        notes: "Version 1.5.0 (build 10) adds German, Spanish, French and Brazilian " \
-               "Portuguese. The menu bar panel stays one language per locale: Turkish is the " \
+        notes: "Version 1.5.1 (build 11) is a maintenance release after the app transfer to the new developer team; " \
+               "1.5.0 added German, Spanish, French and Brazilian Portuguese. The menu bar panel stays one language per locale: Turkish is the " \
                "source language and the other five come from the string catalog; the AI demo " \
                "chat answers in the interface language. " \
                "Menu bar system monitor; no account is required anywhere. The AI " \
