@@ -17,7 +17,12 @@ fastlane mac register       # ilk kurulum: App ID + ASC kaydı (bir kez)
 fastlane mac beta|release|metadata|submit
 ```
 
-**Test yok.** Test target'ı tanımlı değil; `swift test` çalışmaz. Doğrulama elle yapılır (`swift run` veya `./build.sh && open`).
+```bash
+swift test                                      # tek test target'ı (Tests/)
+swift test --filter LocalizationCoverageTests   # tek testi çalıştır
+```
+
+Tek test var: `LocalizationCoverageTests` — uygulamayı çalıştırmaz, **kaynak kodu tarar**. `Views/`, `Formatters.swift`, `HealthScore.swift`, `SMCReader.swift` içindeki sabit kullanıcı metinlerinin ve tüm `String(localized:)` çağrılarının `Localizable.xcstrings`'te anahtar olduğunu, İngilizce değerlerde Türkçe harf kalmadığını ve `Components`/`AlertSettingsSection`/`PopoverView`'daki `Text(localizedKey(...))` kalıplarının durduğunu denetler. Sebebi App Store 2.1(a) reddi (aynı ekranda karışık dil). Kullanıcıya görünen metne dokunduysan çalıştır. Geri kalan her şey elle doğrulanır (`swift run` veya `./build.sh && open`).
 
 ### İki derleme varyantı (bkz. `Sources/StatusAppBar/BuildVariant.swift`)
 
@@ -47,7 +52,7 @@ Not: workflow `runs-on: macos-14` (GitHub-hosted) kullanıyor — workspace'in "
 
 ```
 Monitor.sample()  ─▶  XMetrics (nonisolated struct, değer tipi)
-        │  (7 monitor, Sampler aktörünün izole deposunda)
+        │  (8 monitor, Sampler aktörünün izole deposunda)
         ▼
    actor Sampler ──▶ Sampler.Sample (Sendable) ──▶ MetricsManager (@MainActor)
                                                           │
@@ -62,7 +67,7 @@ Yeni metrik eklemek = yeni `nonisolated` Monitor + `Models.swift`'e `nonisolated
 
 Paket **Swift 6 dil modunda**, `defaultIsolation(MainActor.self)` + `NonisolatedNonsendingByDefault` ile derlenir (`Package.swift`). Yani **her şey varsayılan olarak `@MainActor`**; arka plan tek bir yerde, açıkça.
 
-- **Tek arka plan yeri `actor Sampler`.** 7 monitor onun izole deposunda yaşar; erişim sıralı ve main thread dışıdır. Eskiden bu garanti bir serial `DispatchQueue` konvansiyonuyla sağlanıyordu — aynı davranış, artık derleyici denetiminde.
+- **Tek arka plan yeri `actor Sampler`.** 8 monitor onun izole deposunda yaşar; erişim sıralı ve main thread dışıdır. Eskiden bu garanti bir serial `DispatchQueue` konvansiyonuyla sağlanıyordu — aynı davranış, artık derleyici denetiminde.
 - **Monitor'ler `nonisolated final class` ve `Sendable` değil.** Kasıtlı: tek başlarına thread-safe değiller, güvenlikleri aktörün içinde olmaktan geliyor. Aktörden dışarı sızmalarını derleyici engelliyor.
 - **`Sampler.sample()` `async` değil.** `ProcessMonitor` `ps` çıktısını beklerken (~30 ms, 10 sn'de bir) cooperative pool thread'ini bloklar. `await`'e çevirmek thread'i serbest bırakırdı ama aktör reentrancy'si açıp monitor'lerin delta state'ini bozabilirdi.
 - **Uyarı değerlendirmesi MainActor'de** — `AppSettings` okur, bildirim tetikler.
@@ -89,6 +94,14 @@ Kod tabanındaki uzun yorum blokları bu kararların gerekçelerini taşıyor; s
 | `AdvisorStore` geçmişi son 20 mesaj + ilk rapor | Gemini `generateContent` durumsuz; her istekte tüm geçmiş gider. İlk mesaj (sistem raporu) sınır dışı tutulur — bağlamın çıpası odur. |
 | "Yazışmayı kopyala" sistem raporunu **dışlar** | Yazışmayı paylaşan kullanıcı makinesinin IP'sini, disk adlarını ve proses listesini paylaşmış olmamalı. |
 
+### Derin analiz (yalnız MAS)
+
+`Alerts/` altındaki AI dosyalarının tamamı `#if MAS` ile sarılı — ücretsiz derleme onları hiç görmez; dokunduysan `swift build -Xswiftc -DMAS` ile kontrol et.
+
+- `AIProvider` (Gemini / Claude / OpenAI / Ollama / LM Studio / Demo) → `AdvisorStore.makeClient` her biri için bir `AIClient` üretir (`GeminiClient`, `AnthropicClient`, `OpenAICompatibleClient` — Ollama ve LM Studio da bunu kullanır, `DemoClient`). Hepsi `AIEvent` akışı döndürür.
+- Araç çağrısı (agent döngüsü): `AITool` (`get_system_status`, `list_processes`, `open_activity_monitor`, `kill_process`) → `AIToolExecutor` yerelde çalıştırır ve **güncel** anlık görüntüyü okur (sohbet başındaki rapor eskir). `kill_process` asla doğrudan çalışmaz: sohbet penceresindeki onay kartı şart — prompt injection'a karşı bu onay atlanamaz, kaldırma.
+- `DemoClient` App Review 2.1(a) "demonstration mode" isteği için var: anahtarsız, veri Mac'ten çıkmadan canlı ölçümden yanıt üretir. Silme.
+
 ### Uyarı motoru
 
 `AlertEngine` kural başına bir durum makinesi yürütür. Üç mekanizma birlikte yanlış-pozitifi ve spam'i çözer — birini kaldırmak diğerlerini işlevsiz bırakır:
@@ -99,11 +112,13 @@ Kod tabanındaki uzun yorum blokları bu kararların gerekçelerini taşıyor; s
 
 Durum düzelince "normale döndü" bildirimi atılır.
 
+Mevcut kurallar: `swapPressure`, `cpuHog`, `thermal`, `uptimeLeak`, `batteryDrain`.
+
 Yeni kural eklemek: `AlertKind`'a case + `dwell` + `title`/`icon`, `AlertRules.swift`'e `Verdict` üreten gövde, `AppSettings.isEnabled/setEnabled`'a switch kolu. Kural sayısı bilinçli olarak az tutuluyor — her ek kural yanlış-pozitif riski.
 
 ## Konvansiyonlar
 
-- **Yorumlar ve kullanıcıya görünen tüm metinler Türkçe.** Kod tanımlayıcıları İngilizce. Kullanıcı-facing string'ler aynı zamanda katalog anahtarıdır: İngilizce çeviriler `Resources/Localizable.xcstrings`'te yaşar (kaynak dil `tr`). Yeni bir kullanıcı-facing string eklerken dinamik olanları `String(localized:)` ile işaretle ve kataloğa `en` çevirisini ekle. Katalog yalnızca MAS (XcodeGen) build'ine girer; SwiftPM build'i anahtarı (Türkçe metni) olduğu gibi gösterir.
+- **Yorumlar ve kullanıcıya görünen tüm metinler Türkçe.** Kod tanımlayıcıları İngilizce. Kullanıcı-facing string'ler aynı zamanda katalog anahtarıdır: çeviriler `Resources/Localizable.xcstrings`'te yaşar (kaynak dil `tr`; hedefler `en`, `de`, `es`, `fr`, `pt-BR`). Yeni bir kullanıcı-facing string eklerken dinamik olanları `String(localized:)` ile işaretle ve kataloğa **beş dilin hepsini** ekle (şu an her anahtar beşini de taşıyor). Dil eklemek/çıkarmak üç yerde eşzamanlı yapılır: katalog, `Info.plist` → `CFBundleLocalizations`, `project.yml` → `knownRegions`; biri eksik kalırsa o dildeki Mac Türkçe anahtarı çizer. App Store metadata'sı ayrıca `fastlane/metadata/<locale>/`'da. Katalog yalnızca MAS (XcodeGen) build'ine girer; SwiftPM build'i anahtarı (Türkçe metni) olduğu gibi gösterir.
 - **Sıfır üçüncü parti bağımlılık.** Metrikler doğrudan çekirdekten okunur (Mach, IOKit, BSD socket, `getifaddrs`). Yeni bağımlılık eklemeden önce bunun README'de öne çıkarılan bir özellik olduğunu hatırla.
 - Ayarlar `UserDefaults`'a `didSet` içinde yazılır; `launchAtLogin` istisna — kaynağı `SMAppService.mainApp.status`, UserDefaults değil.
 - Yorumlar "ne" değil "neden" anlatıyor (özellikle Monitors/ ve Alerts/ altında). Bu üslubu sürdür.
